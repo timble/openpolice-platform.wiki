@@ -20,6 +20,4 @@ or for v2:
 
 Don't forget to clean-up, remove the generated users.csv file from the server:
     
-$ rm users.csv
-
-Done.
+    $ rm users.csv
