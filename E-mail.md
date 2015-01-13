@@ -2,7 +2,7 @@ Sending out e-mails from the code can easily be done using the [com:mailer.contr
 
 We currently have three available methods to send out e-mail:
 
-1. Sendgrid via their HTTP API - this is used on the servers because the firewall blocks outgoing smtp connections
+1. Sendgrid via their [HTTP API](http://sendgrid.com/docs/API_Reference/Web_API/mail.html) - this is used on the servers because the firewall blocks outgoing smtp connections
 2. Using an SMTP server (uses Swiftmailer) - this is useful for mailcatcher, point your smtp server to localhost:1025 and read all outgoing mails via http://police.dev:1080
 3. Fallback: default PHP mail() (Uses Swiftmailer's Swift_MailTransport class)
 
