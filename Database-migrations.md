@@ -113,7 +113,7 @@ First, you can simply filter them based on certain columns. Example
       $this->getZones()->where('twitter', '!=', '') // Select zones which have a Twitter account
       ->where('language', '=', 2, 'AND'); // and speak French.
       
-    return parent::init();
+      return parent::init();
     }
 
 You can also create a list manually - this will override any existing list. This is useful when you only need to migrate a few zones.
