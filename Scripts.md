@@ -19,9 +19,8 @@ Don't forget to clean-up, remove the generated users.csv file from the server:
 
 ## Update Nooku Platform
 
-To update Nooku Framework, go to scripts/update and run the update script.
+To update Nooku Framework, go to [scripts/update](https://github.com/belgianpolice/internet-platform/tree/master/scripts/update) and run the update script.
 
-    cd scripts/update
     sh update.sh
 
 The script first creates a backup of the custom directories (components, themes, scripts, etc). Then it replaces the content of the entire repository with Nooku Framework. After that it moves the custom files back into the repository.
