@@ -25,7 +25,7 @@ To update Nooku Framework, go to [scripts/update](https://github.com/belgianpoli
 
 The script first creates a backup of the custom directories (components, themes, scripts, etc). Then it replaces the content of the entire repository with Nooku Framework. After that it moves the custom files back into the repository.
 
-Custom directories are stored in update.sh in the dirs variable, see example below.
+Custom directories are stored in [update.sh](https://github.com/belgianpolice/internet-platform/blob/master/scripts/update/update.sh) in the dirs variable, see example below.
 
     dirs=(
       "application/admin/component/foobar"
