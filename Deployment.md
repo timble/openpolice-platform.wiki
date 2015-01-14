@@ -29,7 +29,7 @@ To rollback the latest deploy execute:
 
 **Note**: Capistrano rollback doesn't rollback database automatically. To rollback database changes, SSH into the server and execute phpmig rollback:
 
-    cd /var/www/v2.lokalepolitie.be/capistrano/current/scripts/phpmig
+    cd capistrano/current/scripts/phpmig
     phpmig rollback
 
 ## Database migrations
