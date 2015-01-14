@@ -1,12 +1,3 @@
-### Install Capistrano gem
-
-Initially, the installation of Capistrano is easy, just execute these commands:
-
-sudo gem install capistrano
-sudo gem install newrelic_rpm
-
-The first line will install Capistrano, the second command installs New Relic support.
-
 ## Deploying code
 
 To deploy the application, go to {police_repository}/scripts/capistrano and execute this command:
