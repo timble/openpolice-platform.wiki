@@ -25,7 +25,7 @@ To update Nooku Platform, go to [scripts/update](https://github.com/belgianpolic
 
 The script first creates a backup of the custom directories (components, themes, scripts, etc). Then it replaces the content of the entire repository with Nooku Platform. After that it moves the custom files back into the repository.
 
-Custom directories are stored in [update.sh](https://github.com/belgianpolice/internet-platform/blob/master/scripts/update/update.sh) in the dirs variable, see example below.
+Custom directories and files are stored in [update.sh](https://github.com/belgianpolice/internet-platform/blob/master/scripts/update/update.sh) in the `dirs` and `files` variable.
 
     dirs=(
       "application/admin/component/foobar"
@@ -33,4 +33,11 @@ Custom directories are stored in [update.sh](https://github.com/belgianpolice/in
       "application/component/foobar"
     )
 
-If you add a custom directory, you need to update this list too, otherwise it will be removed on update.
+    files=(
+      "README.md"
+      "Vagrantfile"
+      "config/config.php"
+      "component/ckeditor/resources/assets/ckeditor/config.js"
+    )
+
+If you add a custom directory or file, you need to update these lists too, otherwise it will be removed on update.
