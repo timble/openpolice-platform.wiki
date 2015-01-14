@@ -4,17 +4,17 @@ To deploy the application, go to {police_repository}/scripts/capistrano and exec
 
 **For staging:**
 
-`cap staging deploy` or simple `cap deploy`
+    cap staging deploy
 
 **For production:**
 
-`cap production deploy`
+    cap production deploy
 
 ### Database migration
 
 Go to {repository}/scripts/capistrano and execute 
 
-**cap deploy:migrations **
+    cap deploy:migrations
 
 to have capistrano run the Phpmig migration. This will have Phpmig loop through the {repository}/scripts/phpmig/migrations directory, and execute every migration which has not been applied. Example:
 
