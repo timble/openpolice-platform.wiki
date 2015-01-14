@@ -19,7 +19,7 @@ Don't forget to clean-up, remove the generated users.csv file from the server:
 
 ## Update Nooku Platform
 
-To update Nooku Framework, go to [scripts/update](https://github.com/belgianpolice/internet-platform/tree/master/scripts/update) and run the update script.
+To update Nooku Platform, go to [scripts/update](https://github.com/belgianpolice/internet-platform/tree/master/scripts/update) and run the update script.
 
     sh update.sh
 
