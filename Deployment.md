@@ -32,10 +32,6 @@ To rollback the latest deploy execute:
     cd /var/www/v2.lokalepolitie.be/capistrano/current/scripts/phpmig
     phpmig rollback
 
-### Updating Nginx configuration
-
-If you make changes to the Nginx config, you can easily reload it using the `cap production nginx:reload` command. See the [Creating a new site](https://github.com/belgianpolice/internet-platform/wiki/Creating-a-new-site) page for more info.
-
 ## Database migrations
 
 We are using [Phpmig](https://github.com/davedevelopment/phpmig) to generate and execute database migrations. The applied migrations are being stored in the _data_ database's& _migrations_ table. Phpmig queries this table to check which migrations have been executed (_up_ state) and which haven't (_down_ state).
