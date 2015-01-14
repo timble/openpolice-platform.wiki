@@ -37,8 +37,6 @@ If you make changes to the Nginx config, you can easily reload it using the `cap
 
 We are using [Phpmig](https://github.com/davedevelopment/phpmig) to generate and execute database migrations. The applied migrations are being stored in the _data_ database's& _migrations_ table. Phpmig queries this table to check which migrations have been executed (_up_ state) and which haven't (_down_ state).
 
-## Migrate on server deployment
-
 ### Create a new migration file
 
 To create a new migration file, browse to the [/scripts/phpmig](https://github.com/belgianpolice/internet-platform/tree/master/scripts/phpmig) directory and execute the generate command. Please note that we bundle the migration files **per year**!
