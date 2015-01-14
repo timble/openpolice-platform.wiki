@@ -1,4 +1,4 @@
-## Deploying code
+## Code
 
 To deploy the application, go to {police_repository}/scripts/capistrano and execute:
 
