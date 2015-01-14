@@ -1,6 +1,6 @@
 - [Ruby Gems](#ruby-gems)
 - [Phpmig](#phpmig)
-- [Elasticsearch)[#elasticsearch]
+- [Elasticsearch](#elasticsearch)
 
 ## Ruby Gems
 
