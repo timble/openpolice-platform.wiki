@@ -14,7 +14,7 @@ List of Police websites in the UK: http://shkspr.mobi/blog/2014/08/secure-the-po
 * http://coldfrontlabs.ca/blog/making-drupal-fly-apc-memcache-and-squid
 * http://www.igvita.com/2008/02/11/nginx-and-memcached-a-400-boost/
 
-## Varnish
+### Varnish
 
 * http://blogs.osuosl.org/gchaix/2009/10/12/pressflow-varnish-and-caching/
 * https://wiki.fourkitchens.com/display/PF/Configure+Varnish+for+Pressflow
