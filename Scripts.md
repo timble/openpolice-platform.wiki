@@ -11,7 +11,7 @@ Log in via SSH to the production server, navigate to the [scripts/admins](https:
 
 A users.csv file will be created in the same directory. You can download this file to your desktop by running this command on your local machine:
 
-    $ scp police-production:/path-to/capistrano/current/scripts/admins/users.csv ~/Desktop/
+    $ scp police-production:/**path-to**/capistrano/current/scripts/admins/users.csv ~/Desktop/
 
 Don't forget to clean-up, remove the generated users.csv file from the server:
     
