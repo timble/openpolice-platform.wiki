@@ -1,1 +1,1 @@
-Welcome to the internet-platform wiki!
+An open government platform specifically built for the internet websites of the Belgian Police that allows any Police zone to create an open data site. It uses a component based architecture. Written in PHP, HTML, CSS and Javascript. Made by [passionate open source technologists](http://www.timble.net/about/).
