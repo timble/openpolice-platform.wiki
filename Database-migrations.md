@@ -8,15 +8,16 @@ To have capistrano execute the phpmig migrations when you are deploying to eithe
 
 #### Create a new migration file
 
-To create a new migration file, browse to the phpmig directory and execute the generate command. Please note that we bundle the migration files **per year**!
+To create a new migration file, browse to the [/scripts/phpmig](https://github.com/belgianpolice/internet-platform/tree/master/scripts/phpmig) directory and execute the generate command. Please note that we bundle the migration files **per year**!
 In order to generate a new migration file in to the correct subfolder, use the following command:
 
-    cd {repository}/scripts/phpmig
-    bin/phpmig generate AddTestTable ./migrations/`date "+%Y"` # Don't forget the current year!
+    bin/phpmig generate AddTestTable ./migrations/date "+%Y"
 
-This will generate a file like 20140428120659_AddTestTable.php. Open to add migration and rollback codes. By default, Phpmig generates files which are using the default Phpmig Migration class. To include multi-site support we must use our custom class! **The Phpmig configuration is setup in such a way that it won't accept migrations which extend the default class! **You will see a warning each time you run a Phpmig command if one of the migrations isn't setup correctly.
+This will generate a file like `20140428120659_AddTestTable.php`.
 
-You must change the first line of the script from 
+By default, Phpmig generates files which are using the default Phpmig Migration class. To include multi-site support we must use our custom class!
+
+You must change the first line of the script from:
 
     use Phpmig\Migration\Migration;
 
@@ -28,9 +29,9 @@ You can create your up() and down() queries and store them in the $this->_querie
 
     public function up()
     {
-      $this->_queries = "ALTER TABLE `about` ADD `test` INT  NULL  DEFAULT NULL  AFTER `attachments_attachment_id`;";
+        $this->_queries = "ALTER TABLE `about` ADD `test` INT  NULL  DEFAULT NULL  AFTER `attachments_attachment_id`;";
 
-      parent::up();
+        parent::up();
      }
 
 #### Selecting databases 
@@ -42,15 +43,15 @@ First, you can simply filter them based on certain columns. Example
 
     public function init()
     {
-      $this->getZones()->where('twitter', '!=', '') // Select zones which have a Twitter account
-      ->where('language', '=', 2, 'AND'); // and speak French.
+        $this->getZones()->where('twitter', '!=', '') // Select zones which have a Twitter account
+        ->where('language', '=', 2, 'AND'); // and speak French.
       
-      return parent::init();
+        return parent::init();
     }
 
 You can also create a list manually - this will override any existing list. This is useful when you only need to migrate a few zones.
 
-    $this->getZones()->set(array('5388' =&gt; 'Leuven')); // Only apply this migration to Leuven.
+    $this->getZones()->set(array('5388' => 'Leuven')); // Only apply this migration to Leuven.
 
 You can also add custom databases to the list. Make sure to call this after you have setup the necessary column filters as this will first fetch the table rows and then append your new zone. This is useful to add "special" databases, for example the 'data' or 'demo' datase. Example:
 
@@ -74,4 +75,5 @@ or
     bin/phpmig down 20120614234716
 
 To run all migrations which are currently down (eg. after a merge with master branch for example), just run:
+
     bin/phpmig migrate
