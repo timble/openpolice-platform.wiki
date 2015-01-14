@@ -4,7 +4,7 @@ The configuration file (config/config.php) requires a few custom properties to m
 * **api_zendesk**: Zendesk API token
 * **sendgrid_user** and **sendgrid_key**
 * **http_proxy**: the proxy required to establish outgoing connections on the SS servers. See HTTP Proxy.
-* **old_codebase_root** : the path to the location of the sites/ folder in the old codebase. Required in com:uploads to import images from the old articles (/var/www/lokalepolitie.be/capistrano/shared)
+* **old_codebase_root** : the path to the location of the sites/ folder in the v1 codebase. Required in com:uploads to import images from the v1 articles.
 
 ## E-mail
 
