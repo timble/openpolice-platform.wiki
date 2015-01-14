@@ -1,3 +1,6 @@
+- [Code](#code)
+- [Database migrations](#database-migrations)
+
 ## Code
 
 To deploy the application, go to {police_repository}/scripts/capistrano and execute:
