@@ -9,11 +9,10 @@ The first line will install Capistrano, the second command installs New Relic su
 
 ## Elasticsearch
 
-## Installing
-
 Follow these steps to install Elasticsearch 1.2 with Java 1.7 on our CentOS 5.9 servers:
 
 #### Install Java 1.7
+
 <pre>cd /opt/
 wget --no-cookies --no-check-certificate --header "Cookie: gpw_e24=http%3A%2F%2Fwww.oracle.com%2F; oraclelicense=accept-securebackup-cookie" "http://download.oracle.com/otn-pub/java/jdk/7u60-b19/jdk-7u60-linux-i586.tar.gz"
 tar -xzf jdk-7u60-linux-i586.tar.gz
@@ -27,6 +26,7 @@ export JRE_HOME=/opt/jdk1.7.0_60/jre
 export PATH=$PATH:/opt/jdk1.7.0_60/bin:/opt/jdk1.7.0_60/jre/bin</pre>
 
 #### Install Elasticsearch 1.2
+
 <pre>cd /opt/
 wget https://download.elasticsearch.org/elasticsearch/elasticsearch/elasticsearch-1.2.1.tar.gz
 tar -xzf elasticsearch-1.2.1.tar.gz
