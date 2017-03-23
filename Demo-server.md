@@ -2,7 +2,7 @@ The demo sites will be refreshed every hour and pull in the latest master branch
 
 #### Refresh manually
 
-To refresh the demo sites, login as the deploy user then run the update command:
+To refresh the demo sites, login as the **deploy user** then run the update command:
 
     /var/www/internet.openpolice.be/scripts/demo/internet.php reinstall
 
